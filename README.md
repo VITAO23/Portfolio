@@ -11,6 +11,7 @@ Portfólio profissional desenvolvido para apresentar minha trajetória, experiê
 
 [Acessar portfólio](https://portif-lio-seven-brown.vercel.app/)
 
+![Portfólio profissional](preview.png)
 ## Funcionalidades
 
 - Apresentação profissional.
